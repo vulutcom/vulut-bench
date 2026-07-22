@@ -7,13 +7,13 @@ Basit, bağımsız ve tek komutluk **Linux sunucu / VDS benchmark** aracı. CPU,
 ## Kullanım / Usage
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/KULLANICI/vulut-bench/main/bench.sh)
+bash <(curl -s https://raw.githubusercontent.com/vulutcom/vulut-bench/main/bench.sh)
 ```
 
 ya da / or:
 
 ```bash
-curl -O https://raw.githubusercontent.com/KULLANICI/vulut-bench/main/bench.sh
+curl -O https://raw.githubusercontent.com/vulutcom/vulut-bench/main/bench.sh
 bash bench.sh
 ```
 
