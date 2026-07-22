@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # vulut-bench — Basit ve bağımsız Linux sunucu/VDS benchmark aracı
 # CPU, disk I/O, RAM ve ağ (Türkiye lokasyonuna) hızını tek komutla ölçer.
-# Kullanım:  bash <(curl -s https://raw.githubusercontent.com/<KULLANICI>/vulut-bench/main/bench.sh)
+# Kullanım:  bash <(curl -s https://raw.githubusercontent.com/vulutcom/vulut-bench/main/bench.sh)
 # Lisans: MIT  |  https://www.vulut.com
 set -u
 C_R='\033[0;36m'; C_G='\033[0;32m'; C_Y='\033[1;33m'; C_N='\033[0m'; C_B='\033[1m'
